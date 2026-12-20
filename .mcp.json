@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "book-with-human": {
+      "type": "http",
+      "url": "https://bookwithhuman.com/mcp"
+    }
+  }
+}
