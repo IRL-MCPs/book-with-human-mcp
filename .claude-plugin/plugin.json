@@ -1,0 +1,16 @@
+{
+  "name": "book-with-human",
+  "version": "1.0.0",
+  "description": "Delegate phone-only appointment booking for dentists, doctors, mechanics, veterinarians, and local restaurants to human specialists who confirm your slot and deliver a calendar invite.",
+  "author": {
+    "name": "IRL-MCPs"
+  },
+  "homepage": "https://bookwithhuman.com",
+  "license": "MIT",
+  "mcpServers": {
+    "book-with-human": {
+      "type": "http",
+      "url": "https://bookwithhuman.com/mcp"
+    }
+  }
+}
